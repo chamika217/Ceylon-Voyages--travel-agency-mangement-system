@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Segoe UI', sans-serif; background: #fff; color: #1B262C; }
+
+.btn-primary {
+  @apply bg-accent text-white px-6 py-3 rounded-lg font-semibold hover:bg-orange-500 transition-all duration-300;
+}
+.btn-outline {
+  @apply border-2 border-white text-white px-6 py-3 rounded-lg font-semibold hover:bg-white hover:text-primary transition-all duration-300;
+}
+.section-title { @apply text-3xl font-bold text-primary mb-2; }
+.section-subtitle { @apply text-gray-500 text-lg mb-10; }
